@@ -14,7 +14,7 @@ https://www.data.gouv.fr/datasets/musees-de-france-base-museofile
 
 ## Live site:
 
-[https://drsnow75.github.io/explorateur-musees/]
+https://drsnow75.github.io/explorateur-musees/
 
 ## How to run it
 
